@@ -1,5 +1,21 @@
 body{
   margin: 0px;
+ font-family: Georgia, 'Times New Roman', Times, serif;
+ background-color: beige;
+ font-size: 125%;
+}
+
+header{
+  padding: 1rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: lightgreen;
+  padding-top: 1rem;
+  padding-right: 1rem;
+  padding-left: 1rem;
+  padding-bottom: 1rem;
+  background-image: url(AdobeStock_Background.jpeg);
 }
 
 main{
@@ -9,6 +25,11 @@ main{
 
 h1{
   text-align: center;
+  color: white
+}
+
+h3{
+  font-size: 150%;
 }
 .navbar ul{
   list-style-type: none;
