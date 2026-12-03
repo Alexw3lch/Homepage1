@@ -54,3 +54,20 @@ h3{
 .navbar li{
   float: left;
 }
+
+
+.pic-right {
+  float: right;
+  margin-bottom: 4rem;
+  margin-left: 0rem;
+border: 10px solid white;
+box-shadow: 2px 2px 5px black;
+}
+
+footer{
+  background-color: lightsteelblue;
+   align-items: center;
+  padding: 1rem 10% 3rem 10%
+}
+
+
